@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+    <linearGradient id="gold" x1="400" y1="150" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogBg)" />
+  <rect x="130" y="95" width="940" height="440" rx="36" fill="#FFFFFF" fill-opacity="0.05" stroke="url(#gold)" stroke-opacity="0.35" stroke-width="2" />
+  <text x="600" y="265" text-anchor="middle" fill="url(#gold)" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="800" letter-spacing="8">
+    MEGALINE
+  </text>
+  <text x="600" y="340" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="600">
+    Tashqi reklama va Poligrafiya agentligi
+  </text>
+  <text x="600" y="405" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="400">
+    +998 (90) 334-76-16 • Chilonzor, Lutfiy ko'chasi 4-proezd / 2
+  </text>
+</svg>
